@@ -6,5 +6,6 @@ Este espaço é destinado a documentação do projeto, onde serão disponibiliza
 * Infraestrutura
 * Frontend
 * Backend
-## e dentro dos tópicos nos assuntos particulares. Podem utilizar como exemplo a página de Infraestrutura
+## e dentro dos tópicos nos assuntos particulares. 
+Podem utilizar como exemplo a página de Infraestrutura
 
