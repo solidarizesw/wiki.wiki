@@ -8,8 +8,10 @@
 * ### Permitindo tráfego HTTP e acessando instância pelo navegador
  ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/Acesso-web-_-oracle%20cloud.pdf
 
+## CI / CD 
 * ### Instalando o servidor de automatização Jenkins (CI/CD) no Ubuntu 18.04
  ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/jenkins-tutorial.pdf
 
+## Containers
 * ### Começando com Kubernetes, instalação do Minikube e criação de cluster
  ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf
