@@ -10,3 +10,6 @@
 
 * ### Instalando o servidor de automatização Jenkins (CI/CD) no Ubuntu 18.04
  ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/jenkins-tutorial.pdf
+
+* ### Começando com Kubernetes, instalação do Minikube e criação de cluster
+ ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf
