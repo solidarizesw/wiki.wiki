@@ -8,5 +8,5 @@
 * [**Criando sua conta**](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/GettingStarted.pdf)
 * [NoSQL DB](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/OracleNoSQL.pdf)
 * [Permitindo tráfego HTTP](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/Acesso-web-_-oracle%20cloud.pdf)
-*[Instalando Jenkins no Ubuntu 18.04](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/jenkins-tutorial.pdf)
-*[Kubernetes: minikube e cluster](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf)
+* [Instalando Jenkins no Ubuntu 18.04](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/jenkins-tutorial.pdf)
+* [Kubernetes: minikube e cluster](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf)
