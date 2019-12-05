@@ -10,4 +10,4 @@
 * [Permitindo tráfego HTTP](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/Acesso-web-_-oracle%20cloud.pdf)
 * [Instalando Jenkins no Ubuntu 18.04](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/jenkins-tutorial.pdf)
 * [Kubernetes: minikube e cluster](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf)
-* [Instalando o Docker](Infraestrutura/Docker.md)
+* [Instalando o Docker](Infraestrutura/Docker)
