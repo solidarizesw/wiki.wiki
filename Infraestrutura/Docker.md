@@ -5,33 +5,33 @@ Após realizar a instalação do Ubuntu em seu servidor é interessante que seja
 
 Primeiro iremos atualizar o sistema:
 
-> **sudo apt-get update**
+`sudo apt-get update`
 
 Em seguida devemos instalar os pacotes apt-transport-https, ca-certificates, curl, e software-properties-common:
 
-> sudo apt install apt-transport-https ca-certificates curl software-properties-common
+`sudo apt install apt-transport-https ca-certificates curl software-properties-common`
 
 Então devemos adicionar a chave do repositório Docker em nosso sistema:
 
-> curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+` curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
 
 Depois adicionamos o repositório do Docker como fonte para o apt:
 
-> sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
+` sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable" `
 
 
 E atualizamos o as listas do apt:
 
-> sudo apt update
+` sudo apt update`
 
 E finalmente basta utilizar o próprio apt para instalar o Docker:
 
-> sudo apt install docker-ce
+` sudo apt install docker-ce`
 
 Para verificar se está tudo OK com a nossa instalação do Docker vamos rodar o hello-world do docker: 
 
-> docker run hello-world
+` docker run hello-world`
 
 Caso tenha retornado algo como:
 
