@@ -5,7 +5,7 @@ Após realizar a instalação do Ubuntu em seu servidor é interessante que seja
 
 Primeiro iremos atualizar o sistema:
 
-> sudo apt-get update
+> **sudo apt-get update**
 
 Em seguida devemos instalar os pacotes apt-transport-https, ca-certificates, curl, e software-properties-common:
 
