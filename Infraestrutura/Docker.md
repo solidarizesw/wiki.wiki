@@ -43,5 +43,20 @@ This message shows that your installation appears to be working correctly.
 
 Significa que a instalação ocorreu como deveria e que o Docker está funcionando perfeitamente!
 
+Como passo adicional (necessário para integrar ao Plugin Docker do Jenkins) podemos configurar um grupo 'docker' para utilizar o docker sem a necessidade do comando 'sudo'. 
+
+Para isso devemos adicionar o grupo docker:
+
+` sudo groupadd docker `
+
+então basta adicionar ao grupo os usuários que desejamos que possam executar o docker, o comando abaixo adiciona o usuário da sessão atual:
+
+` sudo usermod -aG docker $USER`
+
+Para que o jenkins possa executar o docker podemos adicioná-lo também ao grupo:
+
+` sudo usermod -aG docker jenkins`
+
+
 ### Autor: William Souza (solidarize-sw)
 ### Fonte: https://www.digitalocean.com/community/tutorials/como-instalar-e-usar-o-docker-no-ubuntu-18-04-pt
