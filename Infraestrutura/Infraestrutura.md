@@ -18,3 +18,8 @@
 ## Containers
 * ### Começando com Kubernetes, instalação do Minikube e criação de cluster
  ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf
+
+ ## Git/ Github
+
+ * ### [Primeiros Passos](./Gitbasico.md)
+ 
