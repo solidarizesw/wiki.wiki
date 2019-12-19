@@ -41,13 +41,13 @@ Ao usar esse comando é criada uma pasta oculta chamada ".git" no diretório atu
 
 Para ligar o seu repositório criado ao github, você deve ir até o site do github na aba "Repositories" e criar um novo repositório clicando em "New". Como na figura abaixo:
 
-![NovoRepositório](https://github.com/solidarizesw/wiki/wiki/novoRepositorio.png)
+![NovoRepositório](https://raw.githubusercontent.com/wiki/solidarizesw/wiki/Infraestrutura/assets/novoRepositorio.png)
 
 Na janela que segue de um nome ao seu repositório e clique em "Create repository" no fim da página. Não marque a caixa de README pois você pode criar conflitos com o repositório local caso faça isso (por exemplo, seu repositório no github terá o readme e o local não terá o readme e terá arquivos diferentes, gerando assim conflitos de versão).
 
 Assim que você cria o repositório o próprio github apresenta os passos para que você possa sincronizar seu repositório local com o repositório no github:
 
-![sincronizar](https://github.com/solidarizesw/wiki/wiki/sincronizarGithub.png)
+![sincronizar](https://raw.githubusercontent.com/wiki/solidarizesw/wiki/Infraestrutura/assets/sincronizarGithub.png)
 
 Como já inicializamos o repositório com o git init basta realizar os demais comandos descritos no primeiro bloco da página do github.
 
@@ -117,7 +117,7 @@ Para clonar um repositório diretamente do github, obtendo assim uma cópia loca
 
 Basta copiar a url do repositório que se deseja clonar direto do github, conforme a imagem: 
 
-![gitClone](https://github.com/solidarizesw/wiki/wiki/gitClone.png)
+![gitClone](https://raw.githubusercontent.com/wiki/solidarizesw/wiki/Infraestrutura/assets/gitClone.png)
 
 Note que após clonar um repositório remoto não será necessário inicializá-lo localmente, ele já estará com sua origem remota e sua pasta .git configurada.
 
@@ -187,7 +187,7 @@ Para estas situações utilizamos o Fork. O Fork clona o repositório do projeto
 
 Para realizar um fork basta clicar em fork na parte superior direita na página do projeto que deseja, e escolher seu usuário na janela que irá surgir: 
 
-![fork](https://github.com/solidarizesw/wiki/wiki/fork.png)
+![fork](https://raw.githubusercontent.com/wiki/solidarizesw/wiki/Infraestrutura/assets/fork.png)
 
 O repositório será copiado para os repositórios do seu usuário no github. Após isso é interessante clonar o repositório localmente para sua máquina para trabalhar nele. 
 
