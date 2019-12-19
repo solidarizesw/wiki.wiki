@@ -12,4 +12,4 @@
 * [Kubernetes: minikube e cluster](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf)
 * [Instalando o Docker](https://github.com/solidarizesw/wiki/wiki/Docker)
 * [Integrando Github, Jenkins e Docker](https://github.com/solidarizesw/wiki/wiki/GitJenkinsDocker)
- * [Primeiros Passos com git e github](./Gitbasico.md)
+ * [Primeiros Passos com git e github](https://github.com/solidarizesw/wiki/wiki/Gitbasico)

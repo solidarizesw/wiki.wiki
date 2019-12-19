@@ -21,5 +21,6 @@
 
  ## Git/ Github
 
- * ### [Primeiros Passos](./Gitbasico.md)
+ * ### Primeiros passos 
+ ### https://github.com/solidarizesw/wiki/wiki/Gitbasico
  
