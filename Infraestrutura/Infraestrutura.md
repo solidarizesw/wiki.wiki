@@ -26,4 +26,7 @@
 
  * ### Primeiros passos 
  ### https://github.com/solidarizesw/wiki/wiki/Gitbasico
+
+ * ### Usando as Issues e Projects do Github
+### https://github.com/solidarizesw/wiki/wiki/gitIssuesProjects
  

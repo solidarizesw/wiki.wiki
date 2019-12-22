@@ -14,3 +14,4 @@
 * [Integrando Github, Jenkins e Docker](https://github.com/solidarizesw/wiki/wiki/GitJenkinsDocker)
  * [Primeiros Passos com git e github](https://github.com/solidarizesw/wiki/wiki/Gitbasico)
 * [Criando um Cluster Kubernetes através do Oracle Kubernetes Engine da Oracle](https://github.com/solidarizesw/wiki/wiki/oracleKubernetesEngine)
+* [Usando as Issues e Projects do Github](https://github.com/solidarizesw/wiki/wiki/gitIssuesProjects)
