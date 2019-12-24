@@ -30,3 +30,5 @@
  * ### Usando as Issues e Projects do Github
 ### https://github.com/solidarizesw/wiki/wiki/gitIssuesProjects
  
+ * ### Apresentação Hands-on Git/Github
+ ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/Hands-on_at_GIT%20%26%20GitHub.pdf

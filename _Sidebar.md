@@ -15,3 +15,4 @@
  * [Primeiros Passos com git e github](https://github.com/solidarizesw/wiki/wiki/Gitbasico)
 * [Criando um Cluster Kubernetes através do Oracle Kubernetes Engine da Oracle](https://github.com/solidarizesw/wiki/wiki/oracleKubernetesEngine)
 * [Usando as Issues e Projects do Github](https://github.com/solidarizesw/wiki/wiki/gitIssuesProjects)
+* [Apresentação Hands-on Git/Github](https://github.com/solidarizesw/wiki/blob/master/infraestrutura/Hands-on_at_GIT%20%26%20GitHub.pdf)
