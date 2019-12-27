@@ -16,11 +16,18 @@
  ### https://github.com/solidarizesw/wiki/wiki/GitJenkinsDocker
 
 ## Containers
+
+* ### Instalando o Docker
+### https://github.com/solidarizesw/wiki/wiki/Docker
+
 * ### Começando com Kubernetes, instalação do Minikube e criação de cluster
  ### https://github.com/solidarizesw/wiki/blob/master/infraestrutura/KubernetesCluster.pdf
 
  * ### Criando um Cluster Kubernetes através do Oracle Kubernetes Engine da Oracle
   ### https://github.com/solidarizesw/wiki/wiki/oracleKubernetesEngine
+
+* ### Criando uma aplicação utilizando uma Dockerfile
+ ### https://github.com/solidarizesw/wiki/wiki/dockerfile
 
  ## Git/ Github
 
